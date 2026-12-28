@@ -1,0 +1,60 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:allowBackup="false"
+        android:label="Muse Hub"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:usesCleartextTraffic="false">
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Each account gets its own Android process and WebView data directory. -->
+        <activity android:name=".MuseAccountActivity1" android:exported="false" android:process=":muse_account_1" />
+<activity android:name=".MuseAccountActivity2" android:exported="false" android:process=":muse_account_2" />
+<activity android:name=".MuseAccountActivity3" android:exported="false" android:process=":muse_account_3" />
+<activity android:name=".MuseAccountActivity4" android:exported="false" android:process=":muse_account_4" />
+<activity android:name=".MuseAccountActivity5" android:exported="false" android:process=":muse_account_5" />
+<activity android:name=".MuseAccountActivity6" android:exported="false" android:process=":muse_account_6" />
+<activity android:name=".MuseAccountActivity7" android:exported="false" android:process=":muse_account_7" />
+<activity android:name=".MuseAccountActivity8" android:exported="false" android:process=":muse_account_8" />
+<activity android:name=".MuseAccountActivity9" android:exported="false" android:process=":muse_account_9" />
+<activity android:name=".MuseAccountActivity10" android:exported="false" android:process=":muse_account_10" />
+<activity android:name=".MuseAccountActivity11" android:exported="false" android:process=":muse_account_11" />
+<activity android:name=".MuseAccountActivity12" android:exported="false" android:process=":muse_account_12" />
+<activity android:name=".MuseAccountActivity13" android:exported="false" android:process=":muse_account_13" />
+<activity android:name=".MuseAccountActivity14" android:exported="false" android:process=":muse_account_14" />
+<activity android:name=".MuseAccountActivity15" android:exported="false" android:process=":muse_account_15" />
+<activity android:name=".MuseAccountActivity16" android:exported="false" android:process=":muse_account_16" />
+<activity android:name=".MuseAccountActivity17" android:exported="false" android:process=":muse_account_17" />
+<activity android:name=".MuseAccountActivity18" android:exported="false" android:process=":muse_account_18" />
+<activity android:name=".MuseAccountActivity19" android:exported="false" android:process=":muse_account_19" />
+<activity android:name=".MuseAccountActivity20" android:exported="false" android:process=":muse_account_20" />
+<activity android:name=".MuseAccountActivity21" android:exported="false" android:process=":muse_account_21" />
+<activity android:name=".MuseAccountActivity22" android:exported="false" android:process=":muse_account_22" />
+<activity android:name=".MuseAccountActivity23" android:exported="false" android:process=":muse_account_23" />
+<activity android:name=".MuseAccountActivity24" android:exported="false" android:process=":muse_account_24" />
+<activity android:name=".MuseAccountActivity25" android:exported="false" android:process=":muse_account_25" />
+<activity android:name=".MuseAccountActivity26" android:exported="false" android:process=":muse_account_26" />
+<activity android:name=".MuseAccountActivity27" android:exported="false" android:process=":muse_account_27" />
+<activity android:name=".MuseAccountActivity28" android:exported="false" android:process=":muse_account_28" />
+<activity android:name=".MuseAccountActivity29" android:exported="false" android:process=":muse_account_29" />
+<activity android:name=".MuseAccountActivity30" android:exported="false" android:process=":muse_account_30" />
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.musehub.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>
