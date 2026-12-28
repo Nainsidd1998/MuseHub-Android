@@ -1,5 +1,6 @@
 package com.musehub
 
+import androidx.activity.compose.setContent
 import android.Manifest
 import android.content.Intent
 import android.content.pm.PackageManager
